@@ -1,0 +1,21 @@
+{
+  "name": "ts-vorotilin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "petite-vue.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrontendCourseMP/ts-vorotilin.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FrontendCourseMP/ts-vorotilin/issues"
+  },
+  "homepage": "https://github.com/FrontendCourseMP/ts-vorotilin#readme"
+}
