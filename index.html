@@ -3,17 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vorotilin</title>
-    <link rel="stylesheet" href="nomalize.css">
+    <title>Воротилин</title>
+    <link rel="stylesheet" href="normalize.css/normalize.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <script src="petite-vue.js" defer init></script>
-    <div v-scope="{ count: 0 }">
-        <button @click="count--">-</button>
-    {{ count }}
-        <button @click="count++">+</button>
-    </div>  
+    <script src="petite-vue.js" defer init></script> 
+    <header>
+        <div class="header-wrapper">
+            <h1>Преломление света</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container fullscreen-wrapper">
+            <div class="fullscreen-section section-display">
+                <h2>Демонстрация</h2>
+                <div class="demo"></div>
+            </div>
+            <div class="fullscreen-section section-settings">
+                <div class="mini-section">
+                    <h2>О явлении</h2>
+                    <p>Преломле́ние (рефра́кция) — изменение направления луча (волны), возникающее на границе двух сред, через которые этот луч проходит, или в одной среде, но с меняющимися свойствами, в которой скорость распространения волны неодинакова.</p>
+                </div>
+                <div v-scope="{
+                    rayCounter: 1,
+                    angle: 45,
+                    refIndex: 1.5
+                }" class="mini-section">
+                    <h2>Настройка</h2>
+                    <div>
+                        Количество лучей
+                        <div>
+                            <button @click="rayCounter > 1 ? rayCounter-- : rayCounter">-</button>
+                            {{ rayCounter }}
+                            <button @click="rayCounter < 5 ? rayCounter++ : rayCounter">+</button>
+                        </div>
+                    </div>
+                    <div>
+                        Угол падения луча
+                        <div class="container">
+                            <input 
+                                type="range" 
+                                min="0" 
+                                max="90" 
+                                v-model="angle"
+                                class="slider"
+                            >
+                            <div class="value-display">
+                                Текущее значение: <strong>{{ angle }}°</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        Показатель преломления
+                        <div class="container">
+                            <input 
+                                type="range" 
+                                min="1.0" 
+                                max="2.5" 
+                                step="0.1"
+                                v-model="refIndex"
+                                class="slider"
+                            >
+                            <div class="value-display">
+                                Текущее значение: <strong>{{ refIndex }}</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div class="color-block">
+    </div>
+    <footer>
+        <div class="container footer-wrapper">
+            Илья 241-321
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>

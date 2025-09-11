@@ -1,0 +1,97 @@
+@font-face {
+    font-family: 'Gotham';
+    font-weight: 400;
+    src: url(fonts/Gotham-Black.ttf);
+}
+@font-face {
+    font-family: 'Raleway';
+    font-weight: 400;
+    src: url(fonts/Raleway/static/Raleway-Light.ttf);
+}
+:root {
+    --background-color: #000000;
+    --default: #FFFFFF;
+    font-size: 62.5%;
+    --weight-title: 500;
+    --title-font: 'Gotham';
+    --accent: #ff97b1;
+    --block-border: #202020;;
+}
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration-line: none;
+    color: inherit;
+    transition: 0.4s ease;
+}
+a:hover {
+    color: var(--accent);
+}
+body {
+    background-color: var(--background-color);
+    color: var(--default);
+    font-family: Raleway;
+    font-size: 2rem;
+    overflow-x: hidden;
+}
+h1,h2,h3 {
+    font-family: Gotham;
+}
+h1{
+    font-size: 3rem;
+}
+h2{
+    font-size: 2rem;
+}
+
+header{
+    position: fixed;
+    top:0;
+    width: 100%;
+    max-height: 6rem;
+    z-index: 3;
+    background-color: var(--background-color);
+    border-bottom: 1px solid var(--block-border);
+}
+.header-wrapper {
+    padding-inline: 5%;
+    padding-block: 1.2rem;
+}
+.header-wrapper h1 {
+    margin-block: 0;
+}
+.container {
+    padding-inline: 10%;
+}
+.fullscreen-wrapper {
+    padding-top: 6rem;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+.section-display {
+    flex: 2;
+}
+.section-settings {
+    flex: 1;
+    padding-inline: 3rem;
+    border-left: 1px solid var(--block-border);
+    z-index: 2;
+    background-color: var(--background-color);
+    margin-right: -12vw;
+    padding-left: 5rem;
+    padding-right: 15rem;
+}
+footer {
+    border-top: 1px solid var(--block-border);
+}
+.color-block {
+    z-index: 4;
+    background-color: orangered;
+    width: 100vw;
+    height: 40vh;
+    margin-top: -40vh;
+    overflow: hidden;
+}
